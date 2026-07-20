@@ -1,7 +1,11 @@
 BEGIN:VCARD
 VERSION:3.0
-FN:Kyllian Salgueira
-ADR:;;25 Rue de la Rochelle;Lempdes;;63370;France
+FN:Optik Budget Lempdes
+ORG:Optik Budget
+TITLE:Opticien - Lunetier
 TEL;TYPE=WORK:+33473592085
-ORG:WUEXA
-END:VCARD
+ADR;TYPE=WORK:;;25 Rue de la Rochelle;Lempdes;;63370;France
+NOTE:Votre opticien à Lempdes - Lunettes, lentilles et conseils personnalisés.
+EMAIL;TYPE=WORK:contact@optikbudget.fr
+URL:https://www.optikbudget.fr
+NOTE:Optik Budget Lempdes - Votre opticien pour vos lunettes, lentilles et équipements optiques.
