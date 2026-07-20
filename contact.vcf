@@ -3,7 +3,7 @@ VERSION:3.0
 FN:Optik Budget Lempdes
 ORG:Optik Budget
 TITLE:Opticien - Lunetier
-TEL;TYPE=WORK:+33473592085
+TEL;TYPE=WORK,VOICE:+33473592085
 ADR;TYPE=WORK:;;25 Rue de la Rochelle;Lempdes;;63370;France
 EMAIL;TYPE=WORK:lempdes@optikbudget.fr
 URL:https://www.optikbudget.fr
